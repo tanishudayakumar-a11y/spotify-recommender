@@ -28,3 +28,5 @@ env/
 
 # Jupyter
 .ipynb_checkpoints/
+.cache
+.streamlit/secrets.toml
